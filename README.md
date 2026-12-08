@@ -26,9 +26,33 @@ System Monitor, File Sorter (it's amazing), Melo Player (for watching regular vi
 </div>
 
 
-**Some projects:** <br>
+**Some projects: (ordered by time invested)** <br>
 <table>
   <tr><th></th><th>Name</th><th>Description</th><th></th></tr>
+  <tr>
+  <td><img width="38" height="38" alt="imageView2" src="https://github.com/banekondic1996/Extended-History---Chrome/blob/main/icons/icon128.png" /></td>
+  <td> Extended History - Chrome/Firefox</td>
+  <td> Chrome extension for better history view + storing more then 90 days of history </td>
+  <td><a href="https://github.com/banekondic1996/Extended-History---Chrome">Link</a></td>
+</tr>
+  <tr>
+  <td><img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/f55e11be-1ae7-4743-bd32-ac46a8e6dc57" /></td>
+  <td> Melo Media Player </td> 
+  <td> Media Player for Windows and Linux that can also trim and convert videos  (not vibe coded, made with my brain, needs new features and fixes)</td>
+  <td><a href="https://github.com/banekondic1996/Melo-MediaPlayer">Link</a></td>
+</tr>
+  <tr>
+  <td><img width="38" height="38" alt="imageView2" src="https://github.com/banekondic1996/Extended-Page-Chrome/blob/main/icons/icon128r.png?raw=true" /></td>
+  <td> Extended Page - Chrome/Firefox</td>
+  <td> Chrome extension that replaces new tab homepage with fancy one</td>
+  <td><a href="https://github.com/banekondic1996/Extended-Page-Chrome">Link</a></td>
+</tr>
+<tr>
+  <td><img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/f24a715b-8791-41c8-bb93-8dc40bbd94ae" /></td>
+  <td> Elve Desktop (Windows & Linux) </td>
+  <td> Desktop shell for Windows and Linux (not finished) </td>
+  <td><a href="https://github.com/banekondic1996/Elve-Desktop/tree/dev">Link</a></td>
+</tr>
 <tr>
   <td><img width="38" height="auto" alt="Elve Terminal EE" src="https://github.com/user-attachments/assets/b3ade798-01fe-4f30-96b2-aa524476716c" /></td> 
   <td> Elve Terminal </td> 
@@ -42,6 +66,37 @@ System Monitor, File Sorter (it's amazing), Melo Player (for watching regular vi
   <td><a href="https://github.com/banekondic1996/Elve-SystemMonitor">Link</a></td>
 </tr>
 <tr>
+  <td><img width="38" height="38" alt="imageView2" src="https://github.com/banekondic1996/Edgy-sidebar/blob/main/edgylogo.png" /></td>
+  <td> Edgy sidebar (Windows) </td>
+  <td> Edge sidebar clone I made in 2022 for random discord person, but haven't posted it </td>
+  <td><a href="https://github.com/banekondic1996/Edgy-sidebar">Link</a></td>
+</tr>
+<tr>
+  <td><img width="38" height="38" alt="image" src="https://github.com/banekondic1996/Elve-Mail-Client/blob/main/assets/icon256.png?raw=true" /></td>
+  <td> Elve Mail Client </td>
+  <td> Desktop mail client with blocking and AI anaylsis option (not finished) </td>
+  <td><a href="https://github.com/banekondic1996/Elve-Mail-Client">Link</a></td>
+</tr>
+<tr>
+  <td><img width="38" height="auto" alt="Intersect Messenger" src="https://github.com/user-attachments/assets/e81c1df6-8b89-4247-ac2e-3556e5c39ff3" /></td> 
+  <td> Intersect Messenger </td> 
+  <td> Private chat app </td>
+  <td><a href="https://github.com/banekondic1996/Intersect-Messenger)=">Link</a></td>
+</tr>
+  <tr>
+  <td><img width="38" height="38" alt="2ac38d88-1086-4c72-880c-7d39619bdcc1" src="https://github.com/user-attachments/assets/21fa0e8e-b0ff-4bee-9863-476d9f2fe385" />
+</td>
+  <td> Elve File Manager</td>
+  <td> File manager for Linux (not finished) </td>
+  <td><a href="https://github.com/banekondic1996/Elve-File-Manager">Link</a></td>
+</tr>
+ <tr>
+  <td><img width="38" height="38" alt="imageView2" src="https://github.com/user-attachments/assets/8d476411-8fa3-4143-966a-90b1049d91eb" /></td>
+  <td> Melo Image View </td>
+  <td> Image viewer app for Linux (not finished) </td>
+  <td><a href="https://github.com/banekondic1996/Melo-ImageView/">Link</a></td>
+</tr>
+  <tr>
 <td><img width="38" height="auto" alt="Elve System Monitor" src="https://github.com/user-attachments/assets/27ba4310-c787-4c6b-a88f-e5c8d55cea44" /></td>
   <td> Elve Package Manager </td>
   <td> Package manager for Linux systems</td>
@@ -57,55 +112,6 @@ System Monitor, File Sorter (it's amazing), Melo Player (for watching regular vi
   <td> Elve File Sorter </td>
   <td> File sorting app for Linux</td>
   <td><a href="https://github.com/banekondic1996/Elve-FileSorter">Link</a></td>
-</tr>
-<tr>
-  <td><img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/f55e11be-1ae7-4743-bd32-ac46a8e6dc57" /></td>
-  <td> Melo Media Player </td> 
-  <td> Media Player for Windows and Linux that can also trim and convert videos  (not vibe coded, made with my brain, needs new features and fixes)</td>
-  <td><a href="https://github.com/banekondic1996/Melo-MediaPlayer">Link</a></td>
-</tr>
-      <tr>
-  <td><img width="38" height="38" alt="imageView2" src="https://github.com/banekondic1996/Edgy-sidebar/blob/main/edgylogo.png" /></td>
-  <td> Edgy sidebar (Windows) </td>
-  <td> Edge sidebar clone I made in 2022 for random discord person, but haven't posted it </td>
-  <td><a href="https://github.com/banekondic1996/Edgy-sidebar">Link</a></td>
-</tr>
-<tr>
-  <td><img width="38" height="38" alt="image" src="https://github.com/banekondic1996/Elve-Mail-Client/blob/main/assets/icon256.png?raw=true" /></td>
-  <td> Elve Mail Client </td>
-  <td> Desktop mail client with blocking and AI anaylsis option (not finished) </td>
-  <td><a href="https://github.com/banekondic1996/Elve-Mail-Client">Link</a></td>
-</tr>
-<tr>
-  <td><img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/f24a715b-8791-41c8-bb93-8dc40bbd94ae" /></td>
-  <td> Elve Desktop (Windows & Linux) </td>
-  <td> Desktop shell for Windows and Linux (not finished) </td>
-  <td><a href="https://github.com/banekondic1996/Elve-Desktop/tree/dev">Link</a></td>
-</tr>
-  <tr>
-  <td><img width="38" height="38" alt="2ac38d88-1086-4c72-880c-7d39619bdcc1" src="https://github.com/user-attachments/assets/21fa0e8e-b0ff-4bee-9863-476d9f2fe385" />
-</td>
-  <td> Elve File Manager</td>
-  <td> File manager for Linux (not finished) </td>
-  <td><a href="https://github.com/banekondic1996/Elve-File-Manager">Link</a></td>
-</tr>
-  <tr>
-  <td><img width="38" height="38" alt="imageView2" src="https://github.com/user-attachments/assets/8d476411-8fa3-4143-966a-90b1049d91eb" /></td>
-  <td> Melo Image View </td>
-  <td> Image viewer app for Linux (not finished) </td>
-  <td><a href="https://github.com/banekondic1996/Melo-ImageView/">Link</a></td>
-</tr>
-  <tr>
-  <td><img width="38" height="38" alt="imageView2" src="https://github.com/banekondic1996/Extended-History---Chrome/blob/main/icons/icon128.png" /></td>
-  <td> Extended History - Chrome/Firefox</td>
-  <td> Chrome extension for better history view + storing more then 90 days of history </td>
-  <td><a href="https://github.com/banekondic1996/Extended-History---Chrome">Link</a></td>
-</tr>
-    <tr>
-  <td><img width="38" height="38" alt="imageView2" src="https://github.com/banekondic1996/Extended-Page-Chrome/blob/main/icons/icon128r.png?raw=true" /></td>
-  <td> Extended Page - Chrome/Firefox</td>
-  <td> Chrome extension that replaces new tab homepage with fancy one</td>
-  <td><a href="https://github.com/banekondic1996/Extended-Page-Chrome">Link</a></td>
 </tr>
 </table>
 
