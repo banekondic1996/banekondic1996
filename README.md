@@ -51,7 +51,7 @@ System Monitor, File Sorter (it's amazing), Melo Player (for watching regular vi
   <td><img width="38" height="38" alt="image" src="https://github.com/user-attachments/assets/f24a715b-8791-41c8-bb93-8dc40bbd94ae" /></td>
   <td> Elve Desktop (Windows & Linux) </td>
   <td> Desktop shell for Windows and Linux (not finished) </td>
-  <td><a href="https://github.com/banekondic1996/Elve-Desktop/tree/dev">Link</a></td>
+  <td><a href="https://github.com/banekondic1996/Elve-Desktop/">Link</a></td>
 </tr>
 <tr>
   <td><img width="38" height="auto" alt="Elve Terminal EE" src="https://github.com/user-attachments/assets/b3ade798-01fe-4f30-96b2-aa524476716c" /></td> 
