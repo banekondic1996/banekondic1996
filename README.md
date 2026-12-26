@@ -81,7 +81,7 @@ System Monitor, File Sorter (it's amazing), Melo Player (for watching regular vi
   <td><img width="38" height="auto" alt="Intersect Messenger" src="https://github.com/user-attachments/assets/e81c1df6-8b89-4247-ac2e-3556e5c39ff3" /></td> 
   <td> Intersect Messenger </td> 
   <td> Private chat app </td>
-  <td><a href="https://github.com/banekondic1996/Intersect-Messenger)=">Link</a></td>
+  <td><a href="https://github.com/banekondic1996/Intersect-Messenger">Link</a></td>
 </tr>
   <tr>
   <td><img width="38" height="38" alt="2ac38d88-1086-4c72-880c-7d39619bdcc1" src="https://github.com/user-attachments/assets/21fa0e8e-b0ff-4bee-9863-476d9f2fe385" />
