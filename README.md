@@ -57,7 +57,7 @@ System Monitor, File Sorter (it's amazing), Melo Player (for watching regular vi
   <td><img width="38" height="auto" alt="Elve Terminal EE" src="https://github.com/user-attachments/assets/b3ade798-01fe-4f30-96b2-aa524476716c" /></td> 
   <td> Elve Terminal </td> 
   <td> Terminal emulator for Linux with fancy features </td>
-  <td><a href="https://github.com/banekondic1996/Elve-Terminal">Link</a></td>
+  <td><a href="https://github.com/banekondic1996/Elve-Terminal/tree/qt">Link</a></td>
 </tr>
 <tr>
   <td><img width="38" height="auto" alt="Elve System Monitor" src="https://github.com/user-attachments/assets/97021d33-ca42-433c-a9da-41adfd1f648e" /></td>
